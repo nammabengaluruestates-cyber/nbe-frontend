@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nammabengaluru.com/sitemap.xml
